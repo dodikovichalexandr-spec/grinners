@@ -21,7 +21,7 @@ jobs:
           unityVersion: 6000.0.23f1
           targetPlatform: Android
           buildsPath: build
-          customParameters: -executeMethod BuildAPK.CiBuild
+          buildMethod: BuildAPK.CiBuild
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
